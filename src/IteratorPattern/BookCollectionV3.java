@@ -1,0 +1,24 @@
+package IteratorPattern;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import java.util.TreeSet;
+
+public class BookCollectionV3 implements Iterable<Book> {
+    private TreeSet<Book> books = new TreeSet<>();
+
+    public void addBook(Book book)
+    {
+        books.add(book);
+    }
+
+    @Override
+    public Iterator<Book> iterator() {
+        return books.iterator();
+    }
+
+}
+
+
+
